@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>order-sucessful</title>
+  <style>
+    body {
+      background-color: #4CAF50;
+      height: 100vh;               
+      display: flex;               
+      justify-content: center;     
+      align-items: center;
+    }
+   
+    .tick {
+      width: 40px;
+      height: 20px;
+      border-left: 5px solid white;
+      border-bottom: 5px solid white;
+      transform: rotate(-45deg);
+      margin: 0 auto 20px auto;   /* tick center + space below */
+    }
+
+    .heading-3, .heading-5 {
+      color: #f2f2f2;
+      text-align: center;
+      margin: 10px 0;
+    }
+
+    .container {
+      padding: 20px;
+      border-radius: 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;  /* all center */
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="tick"><i class="fa-regular fa-check"></i></div>
+    <h3 class="heading-3">Your order is successful</h3>
+    <h5 class="heading-5">Thanks for your order</h5>
+  </div>
+</body>
+</html>
